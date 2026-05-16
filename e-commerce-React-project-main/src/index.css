@@ -32,7 +32,7 @@
 }
 .category-btn-light{
   
-  border: 1px solid rgb(231, 18, 174);
+  border: 1px solid #FFD700;
  
 }
 .category-btn-dark{
@@ -42,22 +42,22 @@
 
 }
 .category-btn:hover {
-  background-color: rgb(231, 18, 174);
+  background-color:#FFD700;
   color: white;
 
 }
 .light-navbar {
-  background-color: rgb(251, 219, 245);
+  background-color: rgb(241, 248, 145);
 }
 .light-sidebar{
-  background-color: rgb(251, 219, 245);
+  background-color: rgb(241, 248, 145);
 }
 .light-btn{
-  background-color: rgb(231, 18, 174) !important;
+  background-color: #FFD700 !important;
   color: white !important;
 }
 .icon-light {
-  color: rgb(231, 18, 174);  /* pink */
+  color: #FFD700;  /* gold */
 }
 .icon-dark {
   color: white;
@@ -69,7 +69,7 @@
 }
 .product-light{
   background-color: rgb(251, 219, 245);
-  color: rgb(231, 18, 174);
+  color: #FFD700;
 }
 .product-dark{
   background-color: white;

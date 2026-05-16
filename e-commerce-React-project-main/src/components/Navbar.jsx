@@ -61,7 +61,7 @@ const {cartState} = useContext(CartContextAPI)
             <button className={`btn ${theme === 'light' ? 'light-btn' : 'btn-secondary'}`} type="submit">
               Search
             </button>
-            <span onClick={() => toggleTheme()} className="ms-3 ">{theme == 'light' ? <FaToggleOff style={{ color: 'rgb(231, 18, 174)', fontSize: '1.5rem', marginTop: '0.5rem' }} /> : <FaToggleOn style={{ color: 'black', fontSize: '1.5rem', marginTop: '0.5rem' }} />}</span>
+            <span onClick={() => toggleTheme()} className="ms-3 ">{theme == 'light' ? <FaToggleOff style={{ color: '#FFD700', fontSize: '1.5rem', marginTop: '0.5rem' }} /> : <FaToggleOn style={{ color: 'black', fontSize: '1.5rem', marginTop: '0.5rem' }} />}</span>
 
           </form>
 

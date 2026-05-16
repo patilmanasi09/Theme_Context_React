@@ -19,7 +19,7 @@ const Dashboard = () => {
             {/* Sidebar */}
             <div
               className={`col-md-2  p-3 ${theme === 'light' ? 'light-sidebar' : 'bg-secondary'}`}
-              style={{ backgroundColor: "rgb(251, 219, 245)", color: "white", position: "sticky", top: 0, height: "100vh" }}>
+              style={{ backgroundColor: "rgb(241, 248, 145)", color: "white", position: "sticky", top: 0, height: "100vh" }}>
               <h5 className={`mb-3 ${theme === 'light' ? 'icon-light' : 'icon-dark'}`}>Filters</h5>
               <div>
                 <h6 className={`${theme === 'light' ? 'icon-light' : 'icon-dark'}`}> Category</h6>
