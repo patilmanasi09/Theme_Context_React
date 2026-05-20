@@ -26,7 +26,7 @@ function Login() {
     }
   }
   return (
-    <div className="container mt-5 w-50 h-75 p-5 border border-1 rounded" style={{ backgroundColor: "rgb(251, 219, 245)", color: "white" }}>
+    <div className="container mt-5 w-50 h-75 p-5 border border-1 rounded" style={{ backgroundColor: "rgb(241, 248, 145)", color: "white" }}>
       <h3 className="text-center" style={{ color: "#FFD700)" }}>Login</h3>
       <form>
         <div className="mb-3 ">
